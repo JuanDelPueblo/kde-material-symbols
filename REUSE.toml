@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: none
+# SPDX-License-Identifier: CC0-1.0
+
+version = 1
+SPDX-PackageName = "KDE Material Icons"
+
+[[annotations]]
+path = "icons/**.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "Google LLC",
+    "2026 Carl Schwan <carl@carlschwan.eu>",
+]
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["icons.json", "icons/index.theme"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Carl Schwan <carl@carlschwan.eu>"
+SPDX-License-Identifier = "CC0-1.0"
