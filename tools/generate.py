@@ -105,7 +105,7 @@ def load_mapping(path):
             symbol = value.get("symbol") if isinstance(value, dict) else value
             mirror = value.get("mirror", False) if isinstance(value, dict) else False
             filled = value.get("filled", False) if isinstance(value, dict) else False
-            if (not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", name)
+            if (not re.fullmatch(r"[a-z0-9][a-z0-9_.-]*", name)
                     or not isinstance(symbol, str)
                     or not re.fullmatch(r"[a-z0-9_]+", symbol)
                     or not isinstance(mirror, bool)
