@@ -144,7 +144,9 @@ def generate(source, output, mapping_path, family="outlined"):
     if (resolved_output == source or resolved_output in source.parents
             or source in resolved_output.parents):
         raise ValueError("Source and output directories must be separate")
-    if output.is_symlink() or (output.exists() and not (output / MARKER).is_file()):
+    if output.is_symlink() or (output.exists() and (
+            not output.is_dir()
+            or (not (output / MARKER).is_file() and any(output.iterdir())))):
         raise ValueError(f"Refusing to replace unrecognized output directory: {output}")
     entries = load_mapping(mapping_path)
     # Validate every required input before touching the previous generated theme.
