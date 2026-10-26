@@ -4,7 +4,7 @@ Comment=Material Symbols with KDE color scheme support
 Inherits=breeze,hicolor
 FollowsColorScheme=true
 KDE-Extensions=.svg
-Directories=actions/12,actions/22,actions/24,categories/22,categories/24,devices/22,devices/24,emblems/22,emblems/24,mimetypes/22,mimetypes/24,places/22,places/24,preferences/22,preferences/24,status/22,status/24
+Directories=actions/12,actions/22,actions/24,apps/22,apps/24,categories/22,categories/24,devices/22,devices/24,emblems/22,emblems/24,mimetypes/22,mimetypes/24,places/22,places/24,preferences/22,preferences/24,status/22,status/24
 
 [actions/12]
 Size=12
@@ -19,6 +19,16 @@ Type=Fixed
 [actions/24]
 Size=24
 Context=Actions
+Type=Fixed
+
+[apps/22]
+Size=22
+Context=Applications
+Type=Fixed
+
+[apps/24]
+Size=24
+Context=Applications
 Type=Fixed
 
 [categories/22]
