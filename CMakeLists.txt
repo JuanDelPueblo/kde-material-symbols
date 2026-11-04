@@ -23,15 +23,19 @@ set_property(CACHE MATERIAL_SYMBOLS_FAMILY PROPERTY STRINGS outlined rounded sha
 if(MATERIAL_SYMBOLS_REGENERATE OR NOT MATERIAL_SYMBOLS_FAMILY STREQUAL "outlined")
     find_package(Python3 3.9 REQUIRED COMPONENTS Interpreter)
     set(theme_dir "${CMAKE_CURRENT_BINARY_DIR}/material-symbols")
-    add_custom_target(material-icons ALL
+    add_custom_command(
+        OUTPUT "${theme_dir}/index.theme"
         COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/tools/generate.py"
                 --source "${MATERIAL_SYMBOLS_SOURCE}"
                 --family "${MATERIAL_SYMBOLS_FAMILY}"
+                --mapping "${CMAKE_CURRENT_SOURCE_DIR}/icons.json"
                 --output "${theme_dir}"
-        BYPRODUCTS "${theme_dir}/index.theme"
+        DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/icons.json"
+                "${CMAKE_CURRENT_SOURCE_DIR}/tools/generate.py"
         COMMENT "Generating Material Symbols icon theme"
         VERBATIM
     )
+    add_custom_target(material-icons ALL DEPENDS "${theme_dir}/index.theme")
 else()
     set(theme_dir "${CMAKE_CURRENT_SOURCE_DIR}/icons")
     add_custom_target(material-icons ALL DEPENDS "${theme_dir}/index.theme")

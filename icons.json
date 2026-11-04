@@ -213,7 +213,7 @@
     "view-barcode-qr": "qr_code_scanner",
     "view-calendar": "calendar_month",
     "view-calendar-day": "calendar_today",
-    "view-conversation-balloon": "chat_bubble",
+    "view-conversation-balloon": "reply",
     "view-currency-list": "currency_exchange",
     "view-filter": "filter_list",
     "view-financial-account-cash": "payments",
