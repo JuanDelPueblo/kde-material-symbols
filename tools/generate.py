@@ -138,7 +138,7 @@ def theme_index(directories):
     return "\n".join(lines) + "\n"
 
 
-def generate(source, output, mapping_path, family="outlined"):
+def generate(source, output, mapping_path, family="rounded"):
     source, output = source.resolve(), output.absolute()
     resolved_output = output.resolve()
     if (resolved_output == source or resolved_output in source.parents
@@ -202,7 +202,7 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("build/material-symbols"))
     parser.add_argument("--mapping", type=Path,
                         default=Path(__file__).resolve().parents[1] / "icons.json")
-    parser.add_argument("--family", choices=("outlined", "rounded", "sharp"), default="outlined")
+    parser.add_argument("--family", choices=("outlined", "rounded", "sharp"), default="rounded")
     args = parser.parse_args()
     try:
         count = generate(args.source, args.output, args.mapping, args.family)

@@ -18,9 +18,9 @@ option(MATERIAL_SYMBOLS_REGENERATE "Generate icons from the upstream checkout" O
 
 set(MATERIAL_SYMBOLS_SOURCE "${CMAKE_CURRENT_SOURCE_DIR}/../material-design-icons"
     CACHE PATH "Path to the Google Material Design Icons checkout")
-set(MATERIAL_SYMBOLS_FAMILY "outlined" CACHE STRING "Material Symbols style")
+set(MATERIAL_SYMBOLS_FAMILY "rounded" CACHE STRING "Material Symbols style")
 set_property(CACHE MATERIAL_SYMBOLS_FAMILY PROPERTY STRINGS outlined rounded sharp)
-if(MATERIAL_SYMBOLS_REGENERATE OR NOT MATERIAL_SYMBOLS_FAMILY STREQUAL "outlined")
+if(MATERIAL_SYMBOLS_REGENERATE OR NOT MATERIAL_SYMBOLS_FAMILY STREQUAL "rounded")
     find_package(Python3 3.9 REQUIRED COMPONENTS Interpreter)
     set(theme_dir "${CMAKE_CURRENT_BINARY_DIR}/material-symbols")
     add_custom_command(
