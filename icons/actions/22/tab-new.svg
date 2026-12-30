@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" height="22" viewBox="0 0 22 22" width="22" class="ColorScheme-Text" fill="currentColor">
   <defs>
     <style id="current-color-scheme" type="text/css">
-      .ColorScheme-Text { color: #232629; }
+      .ColorScheme-Text { color: #fcfcfc; }
     </style>
   </defs>
   <g transform="translate(1 1) scale(0.0208333333333333) translate(-0 960)">
-    <path d="M168-264h624v-264H564q-15.3 0-25.65-10.35Q528-548.7 528-564v-132H168v432Zm0 72q-29.7 0-50.85-21.16Q96-234.32 96-264.04v-432.24Q96-726 117.15-747T168-768h624q29.7 0 50.85 21.16Q864-725.68 864-695.96v432.24Q864-234 842.85-213T792-192H168Zm0-72v-432 432Z" class="ColorScheme-Text" fill="currentColor" />
+    <path d="M180.31-264h599.38q4.62 0 8.46-3.85 3.85-3.84 3.85-8.46V-528H560.15q-13.76 0-22.95-9.2-9.2-9.19-9.2-22.95V-696H180.31q-4.62 0-8.46 3.85-3.85 3.84-3.85 8.46v407.38q0 4.62 3.85 8.46 3.84 3.85 8.46 3.85Zm0 52q-27.01 0-45.66-18.66Q116-249.32 116-276.35v-407.62q0-27.03 18.65-45.53t45.66-18.5h599.38q27.01 0 45.66 18.66Q844-710.68 844-683.65v407.62q0 27.03-18.65 45.53T779.69-212H180.31ZM168-264v-432 432Z" class="ColorScheme-Text" fill="currentColor" />
   </g>
 </svg>
